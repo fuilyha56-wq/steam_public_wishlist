@@ -1,0 +1,40 @@
+{
+    "name": "steam_public_wishlist",
+    "display_name": "Steam 公开愿望单与降价提醒",
+    "version": "0.1.0",
+    "description": "通过公开 Steam 愿望单抓取、ITAD API 或 MCP 查询游戏价格，并提供自然语言降价提醒。",
+    "author": "Neo-MoFox Plugin Community",
+    "license": "MIT",
+    "categories": ["tool"],
+    "tags": ["steam", "wishlist", "price", "sale", "tool"],
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "config",
+            "component_name": "config",
+            "dependencies": [],
+            "enabled": true
+        },
+        {
+            "component_type": "tool",
+            "component_name": "query_steam_public_wishlist",
+            "dependencies": [],
+            "enabled": true
+        },
+        {
+            "component_type": "tool",
+            "component_name": "manage_steam_wishlist_watch",
+            "dependencies": [],
+            "enabled": true
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "python_dependencies": [
+        "httpx>=0.28.1"
+    ],
+    "dependencies_required": true
+}
